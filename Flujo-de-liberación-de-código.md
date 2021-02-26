@@ -17,7 +17,4 @@ Antes de realizar un pull hacia la rama master es necesario que cada integrante 
 
 **Calidad:**
 Cada vez que se realiza un cambios se  deben hacer todos los pasos del control de cambios, lo mismo debe pasar con la documentación cada vez que se sube un cambio de la documentación esta debe ser aceptada y revisada por todos los integrantes del equipo, Además, en un tiempo determinado del proyecto se debe realizar un análisis estático a todo el código para validar y verificar que este no tenga errores de malas prácticas.
-El objetivo de la Trabajos Expres es ofrecer servicios sin salir de casa y la persona que contrata pueda elegir el mejor servicio para resolver su necesidad, de igual forma las personas pueden ofrecer servicios con el fin de publicar el precio por su servicio y llegar a un mayor número de personas.
 
-Para leer más a detalle la documentación de la visión y requisitos acceda a ella mediante el siguiente link: 
-https://drive.google.com/drive/folders/1VyQ8tqiA7Q2J0zhWDIwg581wJdBFusmK?usp=sharing
