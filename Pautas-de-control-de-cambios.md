@@ -14,11 +14,11 @@
 # Pull Request
 1. Debe decir detalladamente qué cambios está añadiendo, con un título alusivo a dicho cambio
 2. En la descripción debe colocar todos los detalles del cambio y que clases se modificaron
-3. Antes de hacer un pull request se debe hacer una análisis estático al código.
+3. Todo pull request debe ser revisado por todos los integrantes del equipo antes de ser aceptado.
+4. La persona que hizo el pull reqeust no pude autoaceptarlo.
+5. Antes de hacer un pull request se debe hacer una análisis estático al código.
 
-  3.1 Si el análisis estático reporta algún fallo, no se podrá hacer un  pull request hasta que este sea corregido
-4. Todo pull request debe ser revisado por todos los integrantes del equipo antes de ser aceptado.
-5. La persona que hizo el pull reqeust no pude autoaceptarlo.
+  5.1 Si el análisis estático reporta algún fallo, no se podrá hacer un  pull request hasta que este sea corregido
 
 # Cambios
 1. Cada vez que se realiza un cambios se deben hacer todos los pasos del control de cambios
