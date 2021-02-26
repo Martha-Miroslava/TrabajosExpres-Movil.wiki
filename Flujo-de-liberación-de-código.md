@@ -20,3 +20,4 @@ Antes de realizar un pull hacia la rama master es necesario que cada integrante 
 **Calidad:**
 Cada vez que se realiza un cambios se  deben hacer todos los pasos del control de cambios, lo mismo debe pasar con la documentación cada vez que se sube un cambio de la documentación esta debe ser aceptada y revisada por todos los integrantes del equipo, Además, en un tiempo determinado del proyecto se debe realizar un análisis estático a todo el código para validar y verificar que este no tenga errores de malas prácticas.
 
+[Diagrama de Flujo de liberación de código](https://drive.google.com/file/d/1eTmIS2V2Eg-dyYFVBvSrtvcSHnqLq_TZ/view?usp=sharing)
