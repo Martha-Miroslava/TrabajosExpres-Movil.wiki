@@ -11,6 +11,7 @@ Antes de realizar un pull hacia la rama master es necesario que cada integrante 
 **Control de cambios, construcción y acceso:**
 * Control de cambios: Se debe hacer una nueva rama cada vez que se necesite integrar un nuevo cambio, se trabajará en esta rama y cuando esté finalizada se hará un commit y un pull request. Dicho pull request debe ser revisado por los demás integrantes del proyecto. Una vez que fue revisado por todos, una persona diferente a la que hizo el cambio deberá aceptar el pull request. Cuando se verifique que el cambio está integrado correctamente en la master, la rama debe ser borrada.
 
+![Diagrama del flujo de control](https://drive.google.com/file/d/1eTmIS2V2Eg-dyYFVBvSrtvcSHnqLq_TZ/view?usp=sharing)
 
 * Construcción: Cada rama deberá tener un nombre significativo al cambio en el que se trabajará. Cada commit y pull request  debe decir detalladamente qué cambios está añadiendo, con un título alusivo a dicho cambio y en la descripción debe colocar a detalle la descripción del cambio y que clases se modificaron.
 
