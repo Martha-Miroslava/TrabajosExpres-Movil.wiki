@@ -1,0 +1,16 @@
+En está pagina se explican los diversos documentos que se realizaron para la aplicación de Trabajos Exprés y un link de acceso a cada uno.
+
+# [Documento de visión](https://drive.google.com/file/d/1ADjQ0wJ-jUNXqyy8vNSqno6-SZAnv3IO/view?usp=sharing)
+En el presente documento se detalla el objetivo de Trabajos Exprés con base a la situación actual y las necesidades identificadas. Además de mencionan los requisitos funcionales y no funcionales que deberá abordar la aplicación.
+
+# [Documento de Especificación de requisitos](https://drive.google.com/file/d/1b026taF1IP_HufjeDXWsrpq9EDELWF1V/view?usp=sharing)
+En el presente documento se detallan los requerimientos específicos
+
+# [Documento de diagrama conceptual](https://drive.google.com/file/d/1ahr8lPFzGeR3yJyk_q8yZc9JYBAvOr8A/view?usp=sharing)
+En el presente documento se muestra el [diagrama conceptual](https://drive.google.com/file/d/1-UzXeYTvYNc_NhsLFsXm4Hp_XpaHfWHh/view?usp=sharing) de la aplicación con base a los requisitos y los objetivos del negocio.
+
+# [Documento de arquitectura tecnológica](https://drive.google.com/file/d/1QGkTRUg__T8YY1X_60pC4ufox-QSvII_/view?usp=sharing)
+El el presente documento se justifica la arquitectura tecnológica utilizada en el proyecto.
+
+# [Documento de registro de pruebas](https://drive.google.com/file/d/1ZtCRgXTF-e49XM-7z7c6xaG9QWaM8wGy/view?usp=sharing)
+En el presente documento se explican las pruebas que deberá implementar el sistema
