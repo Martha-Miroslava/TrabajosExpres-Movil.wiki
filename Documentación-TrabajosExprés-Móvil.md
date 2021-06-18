@@ -14,3 +14,6 @@ El el presente documento se justifica la arquitectura tecnológica utilizada en 
 
 # [Documento de registro de pruebas](https://drive.google.com/file/d/1ZtCRgXTF-e49XM-7z7c6xaG9QWaM8wGy/view?usp=sharing)
 En el presente documento se explican las pruebas que deberá implementar el sistema
+
+# [Documentación Final](https://drive.google.com/file/d/13uJAXvNDqtfO5EOzi4fHl1BS82U5l3a9/view?usp=sharing)
+En el presente documento se explican y organizan todas los documentos anterior y se engloban en uno solo
