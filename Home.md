@@ -11,5 +11,3 @@
 * [Documentación de la aplicación ](https://github.com/Martha-Miroslava/TrabajosExpres-Movil/wiki/Documentaci%C3%B3n-TrabajosExpr%C3%A9s-M%C3%B3vil)
 
 * [Alcance](https://github.com/Martha-Miroslava/TrabajosExpres-Movil/wiki/Alcance)
-
-* [Documentación Final](https://drive.google.com/file/d/13uJAXvNDqtfO5EOzi4fHl1BS82U5l3a9/view?usp=sharing)
