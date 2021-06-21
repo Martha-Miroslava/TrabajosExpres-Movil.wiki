@@ -18,7 +18,7 @@ El el presente documento se justifica la arquitectura tecnológica utilizada en 
 # [Documento de diseño](https://drive.google.com/file/d/1ABhKnEKaBMz2W7SOR9DLNF_MT1pOYwzh/view?usp=sharing)
 El el presente documento se muestran los artefactos de diseño de este proyecto según el añcance.
 
-# [Documento de registro de pruebas](https://drive.google.com/file/d/1ZtCRgXTF-e49XM-7z7c6xaG9QWaM8wGy/view?usp=sharing)
+# [Documento de registro de pruebas](https://drive.google.com/file/d/1ZrLkmWIrzst8J6vUalyyMK0G00HuNzti/view?usp=sharing)
 En el presente documento se explican las pruebas que deberá implementar el sistema
 
 # [Documentación Final](https://drive.google.com/file/d/1q9BYghk8B47BTpkfY7BQjyjFEWu8gxNp/view?usp=sharing)
