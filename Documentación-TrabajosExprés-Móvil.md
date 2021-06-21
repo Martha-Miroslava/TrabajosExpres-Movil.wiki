@@ -15,7 +15,7 @@ En el presente documento se muestra el diagrama de casos de uso de la aplicació
 # [Documento de arquitectura tecnológica](https://drive.google.com/file/d/1QGkTRUg__T8YY1X_60pC4ufox-QSvII_/view?usp=sharing)
 El el presente documento se justifica la arquitectura tecnológica utilizada en el proyecto.
 
-# [Documento de diseño](https://drive.google.com/file/d/1-x2GeSKOJFRkJXtEoaZjDhk_1l4DWpxR/view?usp=sharing)
+# [Documento de diseño](https://drive.google.com/file/d/1ABhKnEKaBMz2W7SOR9DLNF_MT1pOYwzh/view?usp=sharing)
 El el presente documento se muestran los artefactos de diseño de este proyecto según el añcance.
 
 # [Documento de registro de pruebas](https://drive.google.com/file/d/1ZtCRgXTF-e49XM-7z7c6xaG9QWaM8wGy/view?usp=sharing)
