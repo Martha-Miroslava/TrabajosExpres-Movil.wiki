@@ -23,3 +23,6 @@ En el presente documento se explican las pruebas que deberá implementar el sist
 
 # [Documentación Final](https://drive.google.com/file/d/1q9BYghk8B47BTpkfY7BQjyjFEWu8gxNp/view?usp=sharing)
 En el presente documento se explican y organizan todas los documentos anterior y se engloban en uno solo
+
+# [Video explicativo de las funcionalidades](https://drive.google.com/drive/folders/1G6VV2ezKVhGJAh41D_7NXQD4J-UccMaB?usp=sharing)
+En el presente video se muestran la ejecución de los casos de uso según nuestro alcance
