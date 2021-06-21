@@ -16,7 +16,7 @@ En el presente documento se muestra el diagrama de casos de uso de la aplicació
 El el presente documento se justifica la arquitectura tecnológica utilizada en el proyecto.
 
 # [Documento de diseño](https://drive.google.com/file/d/1ABhKnEKaBMz2W7SOR9DLNF_MT1pOYwzh/view?usp=sharing)
-El el presente documento se muestran los artefactos de diseño de este proyecto según el añcance.
+El el presente documento se muestran los artefactos de diseño de este proyecto según el alcance.
 
 # [Documento de registro de pruebas](https://drive.google.com/file/d/1ZrLkmWIrzst8J6vUalyyMK0G00HuNzti/view?usp=sharing)
 En el presente documento se explican las pruebas que deberá implementar el sistema
