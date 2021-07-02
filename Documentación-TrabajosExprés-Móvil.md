@@ -21,8 +21,5 @@ El el presente documento se muestran los artefactos de diseño de este proyecto 
 # [Documento de registro de pruebas](https://drive.google.com/file/d/1ZrLkmWIrzst8J6vUalyyMK0G00HuNzti/view?usp=sharing)
 En el presente documento se explican las pruebas que deberá implementar el sistema
 
-# [Documentación Final](https://drive.google.com/file/d/1q9BYghk8B47BTpkfY7BQjyjFEWu8gxNp/view?usp=sharing)
-En el presente documento se explican y organizan todas los documentos anterior y se engloban en uno solo
-
 # [Video explicativo de las funcionalidades](https://drive.google.com/drive/folders/1G6VV2ezKVhGJAh41D_7NXQD4J-UccMaB?usp=sharing)
 En el presente video se muestran la ejecución de los casos de uso según nuestro alcance
